@@ -198,5 +198,25 @@
       "islem": "KOMPLE KAPLAMA",
       "urun_adi": "HYPER 210"
     }
+  },
+  {
+    "plaka": "34RDC069",
+    "seri_numarasi": "200 mikron",
+    "arac_model_bilgisi": "Qashqai",
+    "garanti_tarihi": "24/10/2026",
+    "garanti_bitis_tarihi": "",
+    "aktiflik": "Devam ediyor",
+    "musteri_bilgileri": {
+      "plaka": "34RDC069",
+      "ad_soyad": "Özkan Özay",
+      "arac_marka_model": "Qashqai"
+    },
+    "yapilan_islemler": {
+      "garanti_baslangic_tarihi": "24/10/2026",
+      "garanti_bitis_tarihi": "",
+      "dayaniklilik_suresi": "7 Yıl",
+      "islem": "Kaput kaplama",
+      "urun_adi": "200 mikron TPU"
+    }
   }
 ]
