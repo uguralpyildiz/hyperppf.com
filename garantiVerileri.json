@@ -218,5 +218,25 @@
       "islem": "Kaput kaplama",
       "urun_adi": "200 mikron TPU"
     }
+  },
+  {
+    "plaka": "34RNJ791",
+    "seri_numarasi": "",
+    "arac_model_bilgisi": "Renault Duster 2026",
+    "garanti_tarihi": "28/11/2026",
+    "garanti_bitis_tarihi": "",
+    "aktiflik": "Devam ediyor",
+    "musteri_bilgileri": {
+      "plaka": "34RNJ791",
+      "ad_soyad": "EMİR DURSUN",
+      "arac_marka_model": "Renault duster"
+    },
+    "yapilan_islemler": {
+      "garanti_baslangic_tarihi": "28/11/2026",
+      "garanti_bitis_tarihi": "",
+      "dayaniklilik_suresi": "7 Yıl",
+      "islem": "Komple kaplama",
+      "urun_adi": "M150"
+    }
   }
 ]
