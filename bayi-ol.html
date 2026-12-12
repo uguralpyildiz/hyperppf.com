@@ -153,37 +153,39 @@
 								<h1>Bayi Başvuru Formu</h1>
 								
 
-								<form action="forms/contact.php" method="post" class="php-email-form aos-init aos-animate" data-aos="fade-up"
+								<form name="bayi-basvuru" method="post" data-hyper-form autocomplete="on" class="php-email-form aos-init aos-animate" data-aos="fade-up"
 									data-aos-delay="400">
 									<div class="row gy-4">
 								
 										<div class="col-md-6">
-											<input type="text" name="name" class="form-control" placeholder="İsim" required="">
+											<input type="text" name="ad-soyad" class="form-control" placeholder="İsim" autocomplete="name" required="">
 										</div>
 								
 										<div class="col-md-6 ">
-											<input type="email" class="form-control" name="email" placeholder="Email" required="">
+											<input type="email" class="form-control" name="eposta" placeholder="Email" autocomplete="email" required="">
 										</div>
 										<div class="col-md-6">
-											<input type="tel" name="phone" class="form-control" placeholder="Telefon" required="">
+											<input type="tel" name="telefon" class="form-control" placeholder="Telefon" autocomplete="tel" required="">
 										</div>
 								
 										<div class="col-md-6 ">
-											<input type="text" class="form-control" name="brand" placeholder="Marka Adı" required="">
+											<input type="text" class="form-control" name="marka" placeholder="Marka Adı" required="">
 										</div>
 								
 										<div class="col-md-12">
-											<input type="text" class="form-control" name="subject" placeholder="Adres" required="">
+											<input type="text" class="form-control" name="adres" placeholder="Adres" required="">
 										</div>
 										
 								
 										<div class="col-md-12">
-											<textarea class="form-control" name="message" rows="6" placeholder="Mesajınız" required=""></textarea>
+											<textarea class="form-control" name="mesaj" rows="6" placeholder="Mesajınız" required=""></textarea>
 										</div>
 								
 										<div class="col-md-12 text-center">
 								
+											<input type="text" name="bot-field" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
 											<button style="border-radius: 5px;" class="btn btn-secondary" type="submit">Mesajı Gönder</button>
+											<p class="form-status mt-3 mb-0" role="status" aria-live="polite" style="display:none"></p>
 										</div>
 								
 									</div>
@@ -332,6 +334,7 @@
 		<script src="js/tiny-slider.js"></script>
 		<script src="js/custom.js"></script>
 		<script src="js.js"></script>
+		<script src="js/forms.js"></script>
 		<script src="https://api.convotify.com/sdk/v2/loader.js" data-install="inst_miHLjwPWtJwBLkI-Gq_QOw" async></script>
 	<div style="opacity: 1; display:flex; align-items:center; justify-content:center; width:100%; margin-top:0px">
     <style>
