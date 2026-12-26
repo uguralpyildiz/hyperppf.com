@@ -238,5 +238,25 @@
       "islem": "Komple kaplama",
       "urun_adi": "M150"
     }
+  },
+  {
+    "plaka": "34MBC926",
+    "seri_numarasi": "HYPER 220",
+    "arac_model_bilgisi": "TESLA MODEL Y",
+    "garanti_tarihi": "26/12/26",
+    "garanti_bitis_tarihi": "",
+    "aktiflik": "DEVAM EDİYOR",
+    "musteri_bilgileri": {
+      "plaka": "34MBC926",
+      "ad_soyad": "VEDAT BATUR",
+      "arac_marka_model": "TESLA MODEL Y"
+    },
+    "yapilan_islemler": {
+      "garanti_baslangic_tarihi": "26/12/26",
+      "garanti_bitis_tarihi": "",
+      "dayaniklilik_suresi": "5 YIL",
+      "islem": "DÖRT KAPI , ARKA BAGAJ TAMPON,SUNROOF",
+      "urun_adi": "220 MİKRON HYPER"
+    }
   }
 ]
